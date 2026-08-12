@@ -1,0 +1,6 @@
+{
+  "name": "מערכת בקשצים - ביסל\"ט",
+  "description": "מערכת דיגיטלית מתקדמת להגשה, ניהול ומעקב אחר בקשצים לחניכים ומפקדים בביסלט, כולל הפקת נספח א'",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
